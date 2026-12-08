@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-data-pipeline"
+version = "0.1.0"
+description = "Zero-dependency, MCP-style data pipeline toolkit: CSV/JSON conversion, schema inference and validation, dedup, null handling, and multi-step pipelines with run reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["csv", "json", "data-pipeline", "schema-validation", "mcp"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.optional-dependencies]
+# No runtime dependencies. This section is intentionally empty of extras
+# that would pull packages in; tests use the standard-library unittest.
+
+[tool.setuptools.packages.find]
+where = ["src"]
